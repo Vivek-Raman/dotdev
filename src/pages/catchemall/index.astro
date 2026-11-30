@@ -264,7 +264,7 @@ const canonical = new URL("catchemall/", Astro.site ?? "https://vivekraman.dev")
                 )
                 .sort((a, b) => a - b);
               if (numbers.length) {
-                const query = numbers.join(",");
+                const query = `${region.slug}&${numbers.join(",")}`;
                 const copyButton = document.createElement("button");
                 copyButton.type = "button";
                 copyButton.className = "region-card__copy-search";
