@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release dotdev"
+  short_description: "Release dotdev and verify its published Docker image"
+  default_prompt: "Use $release-dotdev to confirm a version, publish this website release, and fix release CI failures with incremental RC versions."

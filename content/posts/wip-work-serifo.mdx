@@ -18,3 +18,130 @@ hidden: true
 ---
 
 # Serifo.ai
+
+## The research workflow
+
+{/* - Set the scene with a fictional study. Start with the decision the researcher needs to make and end with the deck or evidence they can use. */}
+{/* - Describe why review and traceability matter when a chart or conclusion has to be explained to another person. */}
+
+## What I worked on
+
+{/* - Explain where you joined the workflow, what you owned, and which decisions involved collaborators. */}
+{/* - Choose how to connect the pipeline, reporting work, and prototype tools through one recurring problem you encountered. */}
+{/* - Sketch a simple workflow and mark the parts you contributed to. Use the project notes below to decide which details fit that story. */}
+
+## One project in detail
+
+{/* - Pick a case that shows your judgment, such as a reporting decision or a prototype that became easier for others to run. */}
+{/* - Show one before-and-after with a reproducible sample, a result the team measured, or a concrete observation from review. */}
+{/* - Close on what this work taught you about building with domain experts. Point to a question they made you reconsider. */}
+
+{/* Project notes for the Serifo write-up */}
+
+{/* ## Study DSL and report generation */}
+
+{/* ### From a study to a report */}
+
+{/* - Open with a fictional study, its intake, an analysis question, and the chart or slide a researcher ultimately needs. */}
+{/* - Explain what makes the job harder than generating a deck once, such as revising a question, rebuilding sections, or tracing a number back to the analysis. */}
+
+{/* ### How the pipeline models a study */}
+
+{/* - Trace one chart from its source data through analysis, visualization selection, and the deck. Sketch the parts of the graph a reviewer actually needs to understand. */}
+{/* - Describe where deterministic operations end and where narrative or visualization selection makes a judgment call. */}
+{/* - Show how a saved snapshot or a stage fork helps you compare outputs without redoing the entire study. */}
+
+{/* ### One reporting problem I worked on */}
+
+{/* - Choose a concrete reporting problem, such as an appendix rebuild or a slide placement issue. Show the symptom and the artifact you checked after the fix. */}
+{/* - Explain what your regression check was able to establish and where you still needed someone to review the rendered deck. */}
+
+{/* ## Prototype Manager and Template */}
+
+{/* ### Why the prototypes needed a common setup */}
+
+{/* - Open with what a team had to recreate to get a prototype from localhost to a colleague's browser. */}
+{/* - Explain who owns the template, the portal, and each prototype repo. Describe one thing that belongs to an individual prototype and one that belongs in the manager. */}
+
+{/* ### From template to portal */}
+
+{/* - Follow an example prototype through its manifest, frontend bundle, backend router, and entry in the portal. */}
+{/* - Show the local development loop. Explain what made it possible to run a prototype on its own or alongside others. */}
+{/* - Walk through what the portal can still show when one backend fails to load. Use the degraded-state display, search, or sort flow as an example. */}
+
+{/* ### Deployment and maintenance */}
+
+{/* - Choose one deployment path and trace an artifact from CI to the running app. Use the Azure migration as another angle if it illustrates a real trade-off. */}
+{/* - Describe why the platform provides shared authentication or job execution. Explain what you would watch as more teams adopt it. */}
+
+{/* ## Conjoint Engine */}
+
+{/* ### The research workflow */}
+
+{/* - Start with a fictional example, such as designing a subscription plan. Explain what the attributes and levels represent and what decision the study should inform. */}
+{/* - Show one representative input and one result a researcher would inspect. Describe anything they still have to interpret before drawing a conclusion. */}
+
+{/* ### Extracting the engine and UI */}
+
+{/* - Map the calculation engine, interface, and model-assisted steps. Explain why you wanted to extract the engine and UI into a standalone project. */}
+{/* - Describe one dependency or shared assumption that surfaced during extraction and what the prototype contract made explicit. */}
+{/* - Explain where a model is involved and use one concrete output to distinguish it from the numerical analysis. */}
+
+{/* ### Running it as a prototype */}
+
+{/* - Walk through a run that takes time. Show what the progress events tell the researcher and how the output history helps them pick up or compare runs. */}
+{/* - Explain what you used to verify that the standalone version still gave equivalent results for a known input. */}
+
+{/* ## Questionnaire Studio */}
+
+{/* ### From a research brief to questions */}
+
+{/* - Use a fictional brief with an audience, a business decision, and one open question. Show what a researcher needs to decide before fielding the survey. */}
+{/* - Follow the output through intake, draft generation, and review. Pick a question whose wording or place in the survey matters. */}
+
+{/* ### Rules, playbooks, and model jobs */}
+
+{/* - Trace one design choice through the playbook and a model job. Explain why repeatable rules cover part of the work and where the model has room to propose something. */}
+{/* - Show an example of a question or measurement choice linked back to a research objective. Explain how that link helps a reviewer judge the draft. */}
+{/* - Describe one case where a vague brief or conflicting requirements force the system to surface a decision for the researcher. */}
+
+{/* ### What the prototype taught me */}
+
+{/* - Compare two drafts for the same brief and say how you judged them, such as coverage, wording, or whether the answers would support analysis. */}
+{/* - Describe what you learned from the separate recommender experiment if it helps tell the story. State which parts ran in the prototype and which stayed experimental. */}
+
+{/* ## Google Docs rules add-on */}
+
+{/* ### Reviewing a document against a ruleset */}
+
+{/* - Start with a sample editorial rule that is easy to understand but tedious to check across a long Google Doc. */}
+{/* - Show what the author and the ruleset maintainer each control, including how the sidebar lets the author select what to review. */}
+
+{/* ### From a finding to an edit */}
+
+{/* - Trace one model finding back to its target in the document. Show an inline replacement, an insertion, and a comment that leaves the author a decision. */}
+{/* - Explain why some suggestions can omit proposed replacement text. Use an example of a finding that would lose meaning if forced into a text edit. */}
+{/* - Use a formatted paragraph or table to show why preserving document structure matters when applying a suggestion. */}
+
+{/* ### Keeping the add-on usable */}
+
+{/* - Walk through an empty or malformed model response and the feedback the add-on shows. */}
+{/* - Pick one usability improvement, such as surfacing progress in the sidebar. Describe what you observed or tested after the change. */}
+
+{/* ## GCP workstation runner */}
+
+{/* ### Why I needed a workstation runner */}
+
+{/* - Describe the old loop of syncing code, starting a remote study, and finding its logs. Pick the repeated step that most often interrupted you. */}
+{/* - Explain why you kept a CLI and added a dashboard. Show one operation that benefits from each interface. */}
+
+{/* ### Running and inspecting a study */}
+
+{/* - Trace a test run through workspace sync, slot selection, remote execution, and the live log view. Use a screenshot with sample data. */}
+{/* - Explain why you separate run slots while letting them use selected shared input. Describe what you can compare by running two variants side by side. */}
+{/* - Pick a failure you investigated, such as bootstrap trouble or log-stream memory growth. Say what you used to reproduce and verify the behavior. */}
+
+{/* ### Restarting or comparing runs */}
+
+{/* - Show how you start from a saved snapshot to rerun a particular stage and how that changes the time needed to investigate. */}
+{/* - Describe which artifacts and history survive a restart and what you would need to keep for a run someone else could revisit later. */}
